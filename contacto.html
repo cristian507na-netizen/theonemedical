@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto y Clínicas | The One Medical Spa Panamá</title>
+    <meta name="description" content="Agenda tu cita de evaluación en The One Medical Spa. Contamos con sucursales en El Cangrejo (Panamá Centro) y La Chorrera (Plaza Panamá Oeste).">
+    <link rel="canonical" href="https://theonemedicalspa.wixsite.com/esteticaenpanama">
+    <meta property="og:title" content="Contacto | The One Medical Spa">
+    <meta property="og:description" content="Visítanos en El Cangrejo o La Chorrera. Llámanos al 6948 - 7318.">
+    <!-- Unsplash placeholder -->
+    <meta property="og:image" content="assets/hero.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HealthAndBeautyBusiness",
+      "name": "The One Medical Spa",
+      "telephone": "+50769487318",
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle Alberto Navarro, Edificio RAQUEL, Primer Piso",
+          "addressLocality": "El Cangrejo",
+          "addressRegion": "Panamá",
+          "addressCountry": "PA"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "Plaza Panamá Oeste, Barrio Colón frente a NOVEY",
+          "addressLocality": "La Chorrera",
+          "addressRegion": "Panamá Oeste",
+          "addressCountry": "PA"
+        }
+      ]
+    }
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2A2C2B', /* Charcoal Elegante en vez de Navy */
+                        secondary: '#414742',
+                        accent: '#B58B54', /* Dorado sacado del sitio original */
+                        base: '#FCFAF6', /* Blanco Marfil para Spa */
+                        dark: '#1C1C1C',
+                        muted: '#6C757D'
+                    },
+                    fontFamily: {
+                        display: ['"Cormorant Garamond"', 'serif'],
+                        body: ['"Jost"', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        '3xl': '1.5rem',
+                    },
+                    boxShadow: {
+                        'layer': 'rgba(26, 58, 92, 0.04) 0px 0px 0px 1px, rgba(26, 58, 92, 0.04) 0px 1px 1px -0.5px, rgba(26, 58, 92, 0.04) 0px 3px 3px -1.5px, rgba(26, 58, 92, 0.04) 0px 6px 6px -3px, rgba(26, 58, 92, 0.04) 0px 12px 12px -6px, rgba(26, 58, 92, 0.04) 0px 24px 24px -12px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --primary: #2A2C2B;
+            --secondary: #414742;
+            --accent: #B58B54;
+            --bg-base: #FCFAF6;
+            --text-dark: #1C1C1C;
+            --text-muted: #6C757D;
+        }
+
+        body { font-family: 'Jost', sans-serif; background-color: var(--bg-base); color: var(--text-dark); overflow-x: hidden; }
+        h1, h2, h3, h4, .font-display { font-family: 'Cormorant Garamond', serif; }
+        #splash-screen { display: none; } 
+
+        .glass-nav {
+            backdrop-filter: blur(16px);
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(227, 184, 129, 0.25);
+            transition: all 0.3s ease;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 1rem;
+            width: 94%;
+            max-width: 80rem;
+            border-radius: 9999px;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px) scale(0.97);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .revealed { opacity: 1; transform: translateY(0) scale(1); }
+
+        .whatsapp-pulse { animation: pulse-wa 2s infinite; }
+        @keyframes pulse-wa {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass-nav fixed z-50 h-[68px] flex items-center shadow-xl">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-3 active:scale-95 transition-transform">
+                    <div class="h-12 w-auto flex items-center justify-center shrink-0">
+                        <svg viewBox="0 0 100 85" class="h-full w-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 32C50 32 40 26 40 18C40 10 47 7 50 7C53 7 60 10 60 18C60 26 50 32 50 32Z" fill="#B58B54"/>
+                            <path d="M52 34C52 34 66 32 72 26C78 20 77 14 72 14C67 14 62 20 52 34Z" fill="#B58B54" opacity="0.8"/>
+                            <path d="M48 34C48 34 34 32 28 26C22 20 23 14 28 14C33 14 38 20 48 34Z" fill="#B58B54" opacity="0.8"/>
+                            <text x="50" y="58" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-weight="bold" font-size="20" fill="#2A2C2B">The One</text>
+                            <text x="50" y="72" text-anchor="middle" font-family="'Jost', sans-serif" font-weight="500" font-size="7.5" letter-spacing="0.25em" fill="#6C757D">MEDICAL SPA</text>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wide">
+                <a href="index.html" class="text-dark hover:text-accent transition-colors">Inicio</a>
+                <a href="servicios.html" class="text-dark hover:text-accent transition-colors">Tratamientos</a>
+                <a href="nosotros.html" class="text-dark hover:text-accent transition-colors">Nosotros</a>
+                <a href="contacto.html" class="text-primary hover:text-accent transition-colors">Contacto</a>
+            </div>
+
+            <div class="hidden md:flex items-center">
+                <a href="https://wa.me/50769487318?text=Hola,%20quisiera%20agendar%20una%20cita." target="_blank" 
+                   class="bg-accent text-white px-6 py-2 rounded-full font-medium shadow-layer hover:bg-[#b58b54] hover:scale-105 transition-all text-sm flex items-center gap-2">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>Agendar Cita</span>
+                </a>
+            </div>
+
+            <div class="flex items-center gap-3 md:hidden">
+                <a href="https://wa.me/50769487318?text=Hola,%20quisiera%20agendar%20una%20cita." target="_blank" class="bg-accent text-white px-3 py-1.5 rounded-full text-xs font-medium flex items-center gap-1 shadow-sm">
+                    <i data-lucide="calendar" class="w-3 h-3"></i> Cita
+                </a>
+                <button class="text-primary" id="mobile-menu-btn" aria-label="Abrir menú">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-white z-40 transform -translate-y-full transition-transform duration-300 flex flex-col justify-center items-center gap-6">
+        <a href="index.html" class="font-display text-3xl text-dark">Inicio</a>
+        <a href="servicios.html" class="font-display text-3xl text-dark">Tratamientos</a>
+        <a href="nosotros.html" class="font-display text-3xl text-dark">Nosotros</a>
+        <a href="contacto.html" class="font-display text-3xl text-primary font-bold border-b border-primary">Contacto</a>
+    </div>
+
+    <!-- Contact Hero -->
+    <section class="pt-36 pb-20 px-6 lg:px-8 max-w-7xl mx-auto flex flex-col items-center text-center">
+        <span class="text-accent uppercase tracking-widest text-xs font-semibold mb-4 block">Reserva de Citas</span>
+        <h1 class="font-display text-5xl md:text-6xl font-bold text-primary mb-6">Encontremos tu mejor versión.</h1>
+        <p class="text-lg text-muted max-w-2xl">Pónte en contacto con nuestro equipo para solicitar más información o agendar tu diagnóstico en nuestras clínicas de la ciudad de Panamá.</p>
+    </section>
+
+    <!-- Content Section -->
+    <section class="max-w-7xl mx-auto px-6 lg:px-8 py-10 mb-20">
+        <div class="grid lg:grid-cols-2 gap-16">
+            
+            <!-- Left: Contact Form -->
+            <div class="bg-white p-10 rounded-3xl shadow-layer reveal">
+                <h3 class="font-display text-3xl font-bold text-primary mb-8">Envíanos un mensaje</h3>
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-dark mb-2">Nombre completo</label>
+                        <input type="text" id="name" class="w-full px-4 py-3 rounded-2xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors" placeholder="Tu nombre">
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-dark mb-2">Teléfono / WhatsApp</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 rounded-2xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors" placeholder="6948-0000">
+                        </div>
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-dark mb-2">Servicio de interés</label>
+                            <select id="service" class="w-full px-4 py-3 rounded-2xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors bg-white">
+                                <option>Diagnóstico</option>
+                                <option>Corporales (Reducción)</option>
+                                <option>Faciales (Anti-aging)</option>
+                                <option>Depilación Láser</option>
+                                <option>Masajes Terapéuticos</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-dark mb-2">Mensaje (opcional)</label>
+                        <textarea id="message" rows="4" class="w-full px-4 py-3 rounded-2xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-colors resize-none" placeholder="Cuéntanos qué área deseas tratar o mejorar..."></textarea>
+                    </div>
+
+                    <button type="button" onclick="window.location.href='https://wa.me/50769487318?text=Hola,%20quisiera%20solicitar%20una%20cita.'" class="w-full bg-primary text-white py-4 rounded-full font-medium hover:bg-[#122A42] transition-colors flex justify-center items-center gap-2">
+                        Enviar vía WhatsApp <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    </button>
+                    <p class="text-center text-xs text-muted mt-4">Respondemos en menos de 1 hora en horario laboral.</p>
+                </form>
+            </div>
+
+            <!-- Right: Clinic Info -->
+            <div class="flex flex-col gap-8 reveal" style="transition-delay: 150ms;">
+                
+                <!-- Contact Direct -->
+                <div class="bg-primary text-white p-8 rounded-3xl shadow-layer">
+                    <h3 class="font-display text-2xl font-bold mb-6">Atención al Cliente</h3>
+                    <div class="flex items-start gap-4 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                            <i data-lucide="phone" class="w-5 h-5 text-accent"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-white/70">Central Telefónica y WhatsApp (Ambas sedes)</p>
+                            <a href="tel:+50769487318" class="text-2xl font-bold font-display tracking-wider block mt-1 hover:text-accent transition-colors">6948 - 7318</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Loc 1 -->
+                <div class="bg-white p-8 rounded-3xl shadow-layer flex flex-col sm:flex-row gap-6">
+                    <div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center shrink-0 text-primary">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-xl font-bold text-dark mb-2">Clínica El Cangrejo</h4>
+                        <p class="text-sm text-muted mb-4">Calle Alberto Navarro, Edificio RAQUEL, Primer Piso, a un costado del Hotel Príncipe, diagonal al Gimnasio Power Club de Vía Argentina.</p>
+                        <div class="bg-base p-4 rounded-2xl mb-4">
+                            <p class="text-xs font-bold text-primary mb-1 uppercase tracking-wider">Horarios</p>
+                            <p class="text-sm text-dark">Lunes a Viernes: <span class="text-accent underline decoration-accent/30 decoration-2 underline-offset-4">7:00 AM - 7:00 PM</span></p>
+                            <p class="text-sm text-dark mt-1">Sábados: <span class="text-accent underline decoration-accent/30 decoration-2 underline-offset-4">8:00 AM - 3:00 PM</span></p>
+                        </div>
+                        <a href="https://maps.google.com/?q=The+One+Medical+Spa+El+Cangrejo+Panama" target="_blank" class="text-sm text-primary font-bold hover:text-accent flex items-center gap-1 transition-colors">
+                            Ver en Mapa <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Loc 2 -->
+                <div class="bg-white p-8 rounded-3xl shadow-layer flex flex-col sm:flex-row gap-6">
+                    <div class="w-12 h-12 rounded-full bg-primary/5 flex items-center justify-center shrink-0 text-primary">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-display text-xl font-bold text-dark mb-2">Clínica La Chorrera</h4>
+                        <p class="text-sm text-muted mb-4">Plaza Panamá Oeste; Barrio Colón sobre Avenida Las Américas frente a NOVEY, detrás del Banco Banesco.</p>
+                        <div class="bg-base p-4 rounded-2xl mb-4">
+                            <p class="text-xs font-bold text-primary mb-1 uppercase tracking-wider">Horarios</p>
+                            <p class="text-sm text-dark">Lunes a Viernes: <span class="text-accent underline decoration-accent/30 decoration-2 underline-offset-4">9:00 AM - 6:00 PM</span></p>
+                            <p class="text-sm text-dark mt-1">Sábados: <span class="text-accent underline decoration-accent/30 decoration-2 underline-offset-4">8:30 AM - 3:00 PM</span></p>
+                        </div>
+                        <a href="https://maps.google.com/?q=Plaza+Panama+Oeste+La+Chorrera" target="_blank" class="text-sm text-primary font-bold hover:text-accent flex items-center gap-1 transition-colors">
+                            Ver en Mapa <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white relative overflow-hidden pt-20 pb-10 mt-auto">
+        <span class="absolute font-display font-bold text-[18vw] leading-none opacity-5 bottom-0 right-0 pointer-events-none select-none text-white whitespace-nowrap overflow-hidden">
+            THE ONE
+        </span>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/50">
+                <p>Copyright © 2005 - 2026 Dermoestetic Panamá S.A. Todos los derechos reservados.</p>
+                <div class="flex gap-4">
+                    <a href="index.html" class="hover:text-white transition-colors">Volver al Inicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/50769487318?text=Hola,%20estoy%20viendo%20la%20página%20de%20contacto%20y%20quiero%20agendar." 
+       target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg whatsapp-pulse hover:scale-110 transition-transform flex items-center justify-center">
+       <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        lucide.createIcons();
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            let isMenuOpen = false;
+
+            menuBtn.addEventListener('click', () => {
+                isMenuOpen = !isMenuOpen;
+                if (isMenuOpen) {
+                    mobileMenu.classList.remove('-translate-y-full');
+                    menuBtn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+                } else {
+                    mobileMenu.classList.add('-translate-y-full');
+                    menuBtn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+                }
+                lucide.createIcons();
+            });
+
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 60) {
+                    navbar.style.top = '0';
+                    navbar.style.width = '100%';
+                    navbar.style.maxWidth = '100%';
+                    navbar.style.borderRadius = '0 0 1.25rem 1.25rem';
+                } else {
+                    navbar.style.top = '1rem';
+                    navbar.style.width = '94%';
+                    navbar.style.maxWidth = '80rem';
+                    navbar.style.borderRadius = '9999px';
+                }
+            });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry, i) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => entry.target.classList.add('revealed'), i * 80);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
